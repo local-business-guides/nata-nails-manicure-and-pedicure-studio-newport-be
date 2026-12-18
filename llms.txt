@@ -12,8 +12,8 @@
 - Nail salon
 
 ## Guides
-- [Russian Pedicure Newport Beach: A Customer’s Guide](https://local-business-guides.github.io/nata-nails-manicure-and-pedicure-studio-newport-be/russian-pedicure-newport-beach/): Russian pedicure Newport Beach appointments for careful foot care in a private Newport Beach studio.
 - [Planning a nail salon Newport Beach visit](https://local-business-guides.github.io/nata-nails-manicure-and-pedicure-studio-newport-be/nail-salon-newport-beach/): Choose a private nail salon Newport Beach appointment for focused nail and foot care in Newport Beach.
+- [Russian Pedicure Newport Beach: A Customer’s Guide](https://local-business-guides.github.io/nata-nails-manicure-and-pedicure-studio-newport-be/russian-pedicure-newport-beach/): Russian pedicure Newport Beach appointments for careful foot care in a private Newport Beach studio.
 - [Russian Manicure Newport Beach: What to Know Before Booking](https://local-business-guides.github.io/nata-nails-manicure-and-pedicure-studio-newport-be/russian-manicure-newport-beach/): Russian manicure Newport Beach appointments for precise gel nail prep in a private local studio.
 - [Russian Pedicure Near Me in Newport Beach](https://local-business-guides.github.io/nata-nails-manicure-and-pedicure-studio-newport-be/russian-pedicure-near-me-newport-beach/): If you're searching for "russian pedicure near me in newport beach," start by checking that the provider explains exactly what the service includes and how
 - [Russian Manicure Near Me in Newport Beach](https://local-business-guides.github.io/nata-nails-manicure-and-pedicure-studio-newport-be/russian-manicure-near-me-newport-beach/): If you are searching for russian manicure near me in newport beach, start with a licensed nail professional who can explain the steps and adjust the service t
@@ -52,4 +52,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/nata-nails-manicure-and-pedicure-studio-newport-be/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/nata-nails-manicure-and-pedicure-studio-newport-be/news/rss.xml)
-- [Main resource site](https://nata-nails-newport-beach-studio.localwebsites.chatgpt.site/salon-nail-newport-beach)
+- [Main resource site](https://nata-nails-newport-beach-studio.localwebsites.chatgpt.site)
